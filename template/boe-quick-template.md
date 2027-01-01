@@ -5,6 +5,8 @@
 
 ## Input
 - Price: $
+- Units:
+- Year Built:
 - Annual Rent: $
 - Property Tax: $
 - Total Opex: $
